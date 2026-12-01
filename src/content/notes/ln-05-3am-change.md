@@ -6,6 +6,7 @@ description: My network switch updated itself at 3 AM and nearly took the Thanks
 hero: /notes/ln-05/hero.png
 heroAlt: "Title card: 03:50 auto-update, 76 s link down, 03:51 share gone, now back in 45 s"
 topic: Observability
+linkedin: https://www.linkedin.com/posts/kyleprins_my-network-switch-made-a-production-change-share-7533589649647247360-Azjc/
 ---
 
 You know the outage nobody notices because nothing is technically down? Mine nearly took out the Thanksgiving parade.
