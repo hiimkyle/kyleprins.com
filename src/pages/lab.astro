@@ -5,9 +5,9 @@ import { getCollection } from 'astro:content';
 const published = new Set((await getCollection('notes', ({ data }) => !data.draft)).map((n) => n.data.number));
 const parts = [
   { part: 'Why the lab exists at all', notes: [[1, 'ln-01-mac-minis-heating-the-room', 'My Mac Minis Were Just Heating the Room']] },
-  { part: 'Home Assistant', notes: [[2, 'ln-02-1775-things', 'My House Was Tracking 1,775 Things That No Longer Existed'], [3, 'ln-03-waf-report', 'The WAF Report'], [5, 'ln-05-fifteen-sensors', 'Nothing Was Below 20%. Fifteen Sensors Were Already Dead.']] },
-  { part: 'The AI pair', notes: [[4, 'ln-04-ai-refactor-leash', "I Let an AI Refactor My House. Here's the Leash."], [8, 'ln-08-ai-agent-took-down-siem', 'My AI Agent Took Down My SIEM']] },
-  { part: 'Splunk', notes: [[6, 'ln-06-floor-lamp-20-percent', 'One Floor Lamp Was 20% of My Home Assistant Data'], [7, 'ln-07-didnt-drag-a-panel', "I Didn't Drag a Single Panel"], [9, 'ln-09-fell-for-the-default', 'I Work at Splunk and Still Fell for the Default'], [10, 'ln-10-events-from-the-future', 'Some of My Security Events Were From the Future']] },
+  { part: 'Home Assistant', notes: [[2, 'ln-02-1775-things', 'My House Was Tracking 1,775 Things That No Longer Existed'], [3, 'ln-03-waf-report', 'The WAF Report'], [6, 'ln-06-fifteen-sensors', 'Nothing Was Below 20%. Fifteen Sensors Were Already Dead.']] },
+  { part: 'The AI pair', notes: [[4, 'ln-04-ai-refactor-leash', "I Let an AI Refactor My House. Here's the Leash."], [9, 'ln-09-ai-agent-took-down-siem', 'My AI Agent Took Down My SIEM']] },
+  { part: 'Splunk', notes: [[5, 'ln-05-3am-change', 'Nobody Approved the 3 AM Change. It Almost Ate My Thanksgiving Parade.'], [7, 'ln-07-floor-lamp-20-percent', 'One Floor Lamp Was 20% of My Home Assistant Data'], [8, 'ln-08-didnt-drag-a-panel', "I Didn't Drag a Single Panel"], [10, 'ln-10-fell-for-the-default', 'I Work at Splunk and Still Fell for the Default'], [11, 'ln-11-events-from-the-future', 'Some of My Security Events Were From the Future']] },
 ];
 const shown = parts
   .map(({ part, notes }) => ({ part, notes: notes.filter(([n]) => published.has(n as number)) }))
