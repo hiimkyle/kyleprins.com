@@ -6,6 +6,7 @@ description: My new low-battery alert found nothing below 20% on day one. Fiftee
 hero: /notes/ln-06/hero.png
 heroAlt: "Title card: below 20%: none, not reporting: 15, coin cells: 30%, then gone"
 topic: Observability
+linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7536187865718980609/
 ---
 
 My house's old low-battery alert had been switched off since 2022. It pointed at a phone I'd retired, and it had no message text. So the best case was a blank push to a phone nobody carries. Peak monitoring.
