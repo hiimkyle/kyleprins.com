@@ -6,6 +6,7 @@ description: I sent every Home Assistant state change to Splunk with no filters.
 hero: /notes/ln-07/hero.png
 heroAlt: "Title card: 20% of Home Assistant's data, from one floor lamp"
 topic: Data pipelines
+linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7538658800518643712/
 ---
 
 Busy-dad confession. When my AI pair and I hooked Home Assistant up to the Splunk instance in my lab in October, we didn't write a single filter. Every state change in the house goes. The setup plan had a filter step. I put it off until later.
