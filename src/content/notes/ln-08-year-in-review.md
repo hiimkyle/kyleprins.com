@@ -6,6 +6,7 @@ description: Seven Lab Notes in, I went back to see which fixes were still fixed
 hero: /notes/ln-08/hero.png
 heroAlt: "Title card: 3 AM share, pass with an asterisk. Record player, fail. Floor lamp, 20 to 31 percent. Batteries, see me."
 topic: Year in review
+linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7541288628032045056/
 ---
 
 Every year-in-review post is a highlight reel. I was going to write one too. Then I made the mistake of checking.
