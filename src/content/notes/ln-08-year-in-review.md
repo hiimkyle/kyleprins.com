@@ -54,6 +54,6 @@ The detection you tuned in spring is a claim until someone re-tests it. Put a re
 
 What did you fix this year that you'd bet is still working? Check first, then tell me in the comments. I'll be buying batteries.
 
-Happy holidays.
+Merry Christmas and Happy holidays.
 
 -Kyle
